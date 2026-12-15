@@ -1,0 +1,51 @@
+SWYNEX EMBEDDED SYSTEMS INTERNSHIP
+
+TASK 1: DEFINE INTERFACES
+Project: Sensor Monitor (Simulated)
+
+1. sample_id
+Type: String
+Example: SAMPLE-0001
+Purpose: Unique sample identification.
+
+2. timestamp
+Type: ISO date/time string
+Example: 2026-01-01T08:00:00Z
+Purpose: Records when the sample was collected.
+
+3. sensor
+Type: String
+Example: voltage
+Purpose: Identifies the sensor.
+
+4. value
+Type: Numeric
+Example: 42
+Purpose: Stores the sensor reading.
+Unit: Not specified in supplied data.
+
+5. threshold
+Type: Numeric
+Example: 60
+Purpose: Stores the comparison threshold.
+Unit: Must match the sensor reading unit.
+
+6. status
+Type: String
+Example: open
+Purpose: Records the sample status.
+
+ASSUMPTIONS:
+- Input data is fictional practice data.
+- Sample IDs are treated as text.
+- Timestamps use ISO date/time format.
+- Value and threshold must be numeric.
+- Physical sensor units are not specified.
+- Missing values are not silently replaced.
+
+LIMITATIONS:
+- No real hardware is connected.
+- Sensor readings are simulated.
+- Physical units and status rules require confirmation.
+
+END OF INTERFACE SPECIFICATION
